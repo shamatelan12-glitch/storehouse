@@ -1,0 +1,6 @@
+{
+  "name": "أسطول الطرق",
+  "description": "تطبيق أوفلاين لإدارة أسطول المعدات الثقيلة ومعايرة خزان الديزل ومواعيد الصيانة ومستودع قطع الغيار لمشاريع الطرق",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
